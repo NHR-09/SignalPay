@@ -1,0 +1,4 @@
+<resources>
+    <string name="address_label">SignalPay address sharing</string>
+    <string name="scan_prompt">Centre one UPI QR code in the frame</string>
+</resources>

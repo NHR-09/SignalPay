@@ -1,0 +1,6 @@
+<host-apdu-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/address_label" android:requireDeviceUnlock="true">
+    <aid-group android:category="other" android:description="@string/address_label">
+        <aid-filter android:name="F05349474E414C50415901"/>
+    </aid-group>
+</host-apdu-service>

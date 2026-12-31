@@ -1,0 +1,11 @@
+<resources>
+    <style name="SignalTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#073F39</item>
+        <item name="android:colorPrimary">#073F39</item>
+        <item name="android:windowBackground">#F5F7F3</item>
+        <item name="android:statusBarColor">#F5F7F3</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">#073F39</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+</resources>
